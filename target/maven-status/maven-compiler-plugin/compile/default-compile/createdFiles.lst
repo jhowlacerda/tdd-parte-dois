@@ -1,3 +1,4 @@
+br\com\erudio\config\OpenAPIConfig.class
 br\com\erudio\repositories\PersonRepository.class
 br\com\erudio\services\PersonServices.class
 br\com\erudio\exceptions\ExceptionResponse.class

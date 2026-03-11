@@ -1,2 +1,6 @@
-C:\Users\Jhow\Desktop\Jhow\Estudos\Udemy\TDD\1004\src\test\java\br\com\erudio\StartupTests.java
-C:\Users\Jhow\Desktop\Jhow\Estudos\Udemy\TDD\1004\src\test\java\br\com\erudio\repositories\PersonRepositoryTest.java
+C:\Users\Jhow\Desktop\Jhow\Estudos\Udemy\TDD\1004-testes-parte2\src\test\java\br\com\erudio\config\TestConfigs.java
+C:\Users\Jhow\Desktop\Jhow\Estudos\Udemy\TDD\1004-testes-parte2\src\test\java\br\com\erudio\controllers\PersonControllerTest.java
+C:\Users\Jhow\Desktop\Jhow\Estudos\Udemy\TDD\1004-testes-parte2\src\test\java\br\com\erudio\integrationstests\swagger\SwaggerIntegrationTests.java
+C:\Users\Jhow\Desktop\Jhow\Estudos\Udemy\TDD\1004-testes-parte2\src\test\java\br\com\erudio\integrationstests\testcontainers\AbstractIntegrationTest.java
+C:\Users\Jhow\Desktop\Jhow\Estudos\Udemy\TDD\1004-testes-parte2\src\test\java\br\com\erudio\repositories\PersonRepositoryTest.java
+C:\Users\Jhow\Desktop\Jhow\Estudos\Udemy\TDD\1004-testes-parte2\src\test\java\br\com\erudio\services\PersonServicesTest.java

@@ -1,2 +1,7 @@
-br\com\erudio\StartupTests.class
+br\com\erudio\integrationstests\testcontainers\AbstractIntegrationTest$Initializer.class
+br\com\erudio\services\PersonServicesTest.class
 br\com\erudio\repositories\PersonRepositoryTest.class
+br\com\erudio\integrationstests\swagger\SwaggerIntegrationTests.class
+br\com\erudio\config\TestConfigs.class
+br\com\erudio\controllers\PersonControllerTest.class
+br\com\erudio\integrationstests\testcontainers\AbstractIntegrationTest.class

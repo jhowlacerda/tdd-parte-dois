@@ -1,8 +1,9 @@
-C:\Users\Jhow\Desktop\Jhow\Estudos\Udemy\TDD\1004\src\main\java\br\com\erudio\exceptions\ResourceNotFoundException.java
-C:\Users\Jhow\Desktop\Jhow\Estudos\Udemy\TDD\1004\src\main\java\br\com\erudio\exceptions\handler\CustomizedResponseEntityExceptionHandler.java
-C:\Users\Jhow\Desktop\Jhow\Estudos\Udemy\TDD\1004\src\main\java\br\com\erudio\controllers\PersonController.java
-C:\Users\Jhow\Desktop\Jhow\Estudos\Udemy\TDD\1004\src\main\java\br\com\erudio\model\Person.java
-C:\Users\Jhow\Desktop\Jhow\Estudos\Udemy\TDD\1004\src\main\java\br\com\erudio\services\PersonServices.java
-C:\Users\Jhow\Desktop\Jhow\Estudos\Udemy\TDD\1004\src\main\java\br\com\erudio\repositories\PersonRepository.java
-C:\Users\Jhow\Desktop\Jhow\Estudos\Udemy\TDD\1004\src\main\java\br\com\erudio\exceptions\ExceptionResponse.java
-C:\Users\Jhow\Desktop\Jhow\Estudos\Udemy\TDD\1004\src\main\java\br\com\erudio\Startup.java
+C:\Users\Jhow\Desktop\Jhow\Estudos\Udemy\TDD\1004-testes-parte2\src\main\java\br\com\erudio\config\OpenAPIConfig.java
+C:\Users\Jhow\Desktop\Jhow\Estudos\Udemy\TDD\1004-testes-parte2\src\main\java\br\com\erudio\controllers\PersonController.java
+C:\Users\Jhow\Desktop\Jhow\Estudos\Udemy\TDD\1004-testes-parte2\src\main\java\br\com\erudio\exceptions\ExceptionResponse.java
+C:\Users\Jhow\Desktop\Jhow\Estudos\Udemy\TDD\1004-testes-parte2\src\main\java\br\com\erudio\exceptions\handler\CustomizedResponseEntityExceptionHandler.java
+C:\Users\Jhow\Desktop\Jhow\Estudos\Udemy\TDD\1004-testes-parte2\src\main\java\br\com\erudio\exceptions\ResourceNotFoundException.java
+C:\Users\Jhow\Desktop\Jhow\Estudos\Udemy\TDD\1004-testes-parte2\src\main\java\br\com\erudio\model\Person.java
+C:\Users\Jhow\Desktop\Jhow\Estudos\Udemy\TDD\1004-testes-parte2\src\main\java\br\com\erudio\repositories\PersonRepository.java
+C:\Users\Jhow\Desktop\Jhow\Estudos\Udemy\TDD\1004-testes-parte2\src\main\java\br\com\erudio\services\PersonServices.java
+C:\Users\Jhow\Desktop\Jhow\Estudos\Udemy\TDD\1004-testes-parte2\src\main\java\br\com\erudio\Startup.java
